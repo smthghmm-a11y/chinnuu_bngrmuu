@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Lovee You Chinnuuu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-label="Animated particle portrait"></canvas>
+
+    <section class="video-intro" id="videoIntro" aria-label="Opening video">
+      <video id="introVideo" class="intro-video" autoplay muted playsinline preload="auto">
+        <source src="intro-video.mp4" type="video/mp4">
+        <source src="intro-video.webm" type="video/webm">
+      </video>
+      <div class="video-shade"></div>
+      <div class="video-loading" id="videoLoading">A little surprise is waiting…</div>
+    </section>
+
+    <section class="intro hidden-before-video" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow">A LITTLE SURPRISE</div>
+        <div class="for-chinnuu">for chinnuu <span>♡</span></div>
+        <h1>Make a moment<br>out of a photo.</h1>
+        <p>Choose a picture and let the dots tell the story.</p>
+        <label class="upload-button" for="photoInput">Choose a photo</label>
+        <input id="photoInput" type="file" accept="image/*">
+        <div class="file-name" id="fileName">No photo selected</div>
+        <button id="startButton" disabled>Start the surprise <span>↗</span></button>
+        <div class="hint">Best with a clear portrait · Your photo stays on this device</div>
+      </div>
+    </section>
+
+    <div class="final-message" id="finalMessage" aria-live="polite">I lovee youu chinnuuu 💗🥰😘</div>
+    <div class="loading" id="loading" aria-live="polite">Preparing your little surprise…</div>
+    <div class="ending-actions" id="endingActions">
+      <button class="replay" id="replayButton" hidden>Replay ↻</button>
+      <button class="another-photo" id="anotherPhotoButton" hidden>Another photo ♡</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
